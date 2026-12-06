@@ -1,0 +1,22 @@
+{
+  "title": "dsp-drift-lab: filtering, drift compensation and detection experiments on the UCI gas-sensor drift dataset",
+  "description": "Reproducible signal-processing experiments on the UCI Gas Sensor Array Drift dataset: moving-average/median/Kalman filtering, baseline and affine regression drift compensation, shrinkage LDA batch evaluation, matched filtering and ROC/AUC detection. The raw dataset is not redistributed; scripts download it from UCI under its research-only license.",
+  "creators": [
+    {
+      "name": "Drwho9726"
+    }
+  ],
+  "license": "MIT",
+  "upload_type": "software",
+  "access_right": "open",
+  "keywords": [
+    "signal processing",
+    "sensor drift",
+    "Kalman filter",
+    "median filter",
+    "shrinkage LDA",
+    "ROC",
+    "UCI gas sensor"
+  ],
+  "notes": "The UCI Gas Sensor Array Drift dataset is research-only and is not included in this archive. All reported metrics are produced by scripts in the repository."
+}

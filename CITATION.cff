@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite this repository and the UCI dataset."
+title: "dsp-drift-lab: filtering, drift compensation and detection experiments on the UCI gas-sensor drift dataset"
+authors:
+  - family-names: "Drwho9726"
+version: 0.1.0
+date-released: 2026-12-05
+license: MIT
+repository-code: "https://github.com/Drwho9726/dsp-drift-lab"
+keywords:
+  - signal processing
+  - sensor drift
+  - Kalman filter
+  - median filter
+  - ROC
+  - UCI

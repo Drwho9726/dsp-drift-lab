@@ -1,0 +1,141 @@
+{
+  "name": "UCI Gas Sensor Array Drift Dataset",
+  "citation": "A. Vergara, \"Gas Sensor Array Drift Dataset\", UCI Machine Learning Repository, 2012. DOI: 10.24432/C5RP6W.",
+  "license": "Research use only; commercial use is explicitly excluded by the dataset provider. The raw files are not redistributed by this repository.",
+  "source_url": "https://archive.ics.uci.edu/dataset/224/gas+sensor+array+drift+dataset",
+  "summary": {
+    "batches": 10,
+    "total_samples": 13910,
+    "features": 128,
+    "classes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "per_batch": [
+      {
+        "batch": 1,
+        "samples": 445,
+        "class_counts": {
+          "1": 90,
+          "2": 98,
+          "3": 83,
+          "4": 30,
+          "5": 70,
+          "6": 74
+        }
+      },
+      {
+        "batch": 2,
+        "samples": 1244,
+        "class_counts": {
+          "1": 164,
+          "2": 334,
+          "3": 100,
+          "4": 109,
+          "5": 532,
+          "6": 5
+        }
+      },
+      {
+        "batch": 3,
+        "samples": 1586,
+        "class_counts": {
+          "1": 365,
+          "2": 490,
+          "3": 216,
+          "4": 240,
+          "5": 275,
+          "6": 0
+        }
+      },
+      {
+        "batch": 4,
+        "samples": 161,
+        "class_counts": {
+          "1": 64,
+          "2": 43,
+          "3": 12,
+          "4": 30,
+          "5": 12,
+          "6": 0
+        }
+      },
+      {
+        "batch": 5,
+        "samples": 197,
+        "class_counts": {
+          "1": 28,
+          "2": 40,
+          "3": 20,
+          "4": 46,
+          "5": 63,
+          "6": 0
+        }
+      },
+      {
+        "batch": 6,
+        "samples": 2300,
+        "class_counts": {
+          "1": 514,
+          "2": 574,
+          "3": 110,
+          "4": 29,
+          "5": 606,
+          "6": 467
+        }
+      },
+      {
+        "batch": 7,
+        "samples": 3613,
+        "class_counts": {
+          "1": 649,
+          "2": 662,
+          "3": 360,
+          "4": 744,
+          "5": 630,
+          "6": 568
+        }
+      },
+      {
+        "batch": 8,
+        "samples": 294,
+        "class_counts": {
+          "1": 30,
+          "2": 30,
+          "3": 40,
+          "4": 33,
+          "5": 143,
+          "6": 18
+        }
+      },
+      {
+        "batch": 9,
+        "samples": 470,
+        "class_counts": {
+          "1": 61,
+          "2": 55,
+          "3": 100,
+          "4": 75,
+          "5": 78,
+          "6": 101
+        }
+      },
+      {
+        "batch": 10,
+        "samples": 3600,
+        "class_counts": {
+          "1": 600,
+          "2": 600,
+          "3": 600,
+          "4": 600,
+          "5": 600,
+          "6": 600
+        }
+      }
+    ]
+  }
+}

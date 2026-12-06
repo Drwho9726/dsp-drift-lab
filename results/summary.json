@@ -1,0 +1,195 @@
+{
+  "project": "dsp-drift-lab",
+  "version": "0.1.0",
+  "model_level": "analytical/simulated (synthetic) + real public dataset",
+  "raw_data_redistributed": false,
+  "generated_utc": "2026-12-05T11:10:35+00:00",
+  "environment": {
+    "python": "3.14.2",
+    "numpy": "2.4.6"
+  },
+  "dataset": {
+    "name": "UCI Gas Sensor Array Drift Dataset",
+    "citation": "A. Vergara, \"Gas Sensor Array Drift Dataset\", UCI Machine Learning Repository, 2012. DOI: 10.24432/C5RP6W.",
+    "license": "Research use only; commercial use is explicitly excluded by the dataset provider. The raw files are not redistributed by this repository.",
+    "batches": 10,
+    "total_samples": 13910,
+    "features": 128
+  },
+  "synthetic": {
+    "filters": {
+      "raw_rmse": 0.1956679142752146,
+      "best_method": "median",
+      "best_parameter": "window=21",
+      "best_rmse": 0.06957815699411396,
+      "rmse_reduction_fraction": 0.6444069164234585
+    },
+    "detection": {
+      "auc": 0.9870000000000001,
+      "true_delay": 180,
+      "estimated_delay": 180,
+      "noise_std": 0.5,
+      "template_length": 41
+    }
+  },
+  "real": {
+    "batches_loaded": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "filter_trace": {
+      "batch": 1,
+      "feature_index": 0,
+      "samples": 445,
+      "rows": [
+        {
+          "method": "none",
+          "roughness_ratio": 1.0,
+          "correlation_with_raw": 1.0
+        },
+        {
+          "method": "moving_average(window=11)",
+          "roughness_ratio": 0.2156724730714178,
+          "correlation_with_raw": 0.9268813104485747
+        },
+        {
+          "method": "median(window=11)",
+          "roughness_ratio": 0.36833809873681417,
+          "correlation_with_raw": 0.9519344889077224
+        },
+        {
+          "method": "kalman(q=0.001,r=0.04)",
+          "roughness_ratio": 0.2039878308614274,
+          "correlation_with_raw": 0.8879336659567852
+        }
+      ]
+    },
+    "drift": {
+      "n_per_class": 20,
+      "rows": [
+        {
+          "batch": 1.0,
+          "n_calibration": 115.0,
+          "n_test": 330.0,
+          "raw_accuracy": 0.9393939393939394,
+          "baseline_accuracy": 0.9393939393939394,
+          "regression_accuracy": 0.9393939393939394,
+          "class_shift_before": 0.0,
+          "class_shift_after": 2.430041649226994e-15
+        },
+        {
+          "batch": 2.0,
+          "n_calibration": 102.0,
+          "n_test": 1142.0,
+          "raw_accuracy": 0.2723292469352014,
+          "baseline_accuracy": 0.43782837127845886,
+          "regression_accuracy": 0.7057793345008757,
+          "class_shift_before": 9.918210566817658,
+          "class_shift_after": 3.2864076756473897
+        },
+        {
+          "batch": 3.0,
+          "n_calibration": 100.0,
+          "n_test": 1486.0,
+          "raw_accuracy": 0.3082099596231494,
+          "baseline_accuracy": 0.16352624495289367,
+          "regression_accuracy": 0.4226110363391655,
+          "class_shift_before": 28.340048227013853,
+          "class_shift_after": 4.729659013307414
+        },
+        {
+          "batch": 4.0,
+          "n_calibration": 67.0,
+          "n_test": 94.0,
+          "raw_accuracy": 0.18085106382978725,
+          "baseline_accuracy": 0.11702127659574468,
+          "regression_accuracy": 0.3829787234042553,
+          "class_shift_before": 30.541585990069116,
+          "class_shift_after": 4.8619328272836295
+        },
+        {
+          "batch": 5.0,
+          "n_calibration": 84.0,
+          "n_test": 113.0,
+          "raw_accuracy": 0.26548672566371684,
+          "baseline_accuracy": 0.008849557522123894,
+          "regression_accuracy": 0.6106194690265486,
+          "class_shift_before": 20.831283904003456,
+          "class_shift_after": 4.6832724259657095
+        },
+        {
+          "batch": 6.0,
+          "n_calibration": 114.0,
+          "n_test": 2186.0,
+          "raw_accuracy": 0.4039341262580055,
+          "baseline_accuracy": 0.37831655992680696,
+          "regression_accuracy": 0.31564501372369624,
+          "class_shift_before": 21.4485534330875,
+          "class_shift_after": 4.517822241960038
+        },
+        {
+          "batch": 7.0,
+          "n_calibration": 120.0,
+          "n_test": 3493.0,
+          "raw_accuracy": 0.21729172630976237,
+          "baseline_accuracy": 0.12911537360435155,
+          "regression_accuracy": 0.2828514171199542,
+          "class_shift_before": 18.00183705373024,
+          "class_shift_after": 5.258858796876066
+        },
+        {
+          "batch": 8.0,
+          "n_calibration": 95.0,
+          "n_test": 199.0,
+          "raw_accuracy": 0.2562814070351759,
+          "baseline_accuracy": 0.20100502512562815,
+          "regression_accuracy": 0.2814070351758794,
+          "class_shift_before": 11.98453930495326,
+          "class_shift_after": 5.341449729361389
+        },
+        {
+          "batch": 9.0,
+          "n_calibration": 120.0,
+          "n_test": 350.0,
+          "raw_accuracy": 0.4228571428571429,
+          "baseline_accuracy": 0.44857142857142857,
+          "regression_accuracy": 0.26,
+          "class_shift_before": 14.284705079485342,
+          "class_shift_after": 4.972926491123041
+        },
+        {
+          "batch": 10.0,
+          "n_calibration": 120.0,
+          "n_test": 3480.0,
+          "raw_accuracy": 0.2908045977011494,
+          "baseline_accuracy": 0.27586206896551724,
+          "regression_accuracy": 0.3031609195402299,
+          "class_shift_before": 16.025827030617673,
+          "class_shift_after": 5.366662807222853
+        }
+      ],
+      "summary": {
+        "mean_raw_accuracy": 0.29089399957923234,
+        "mean_baseline_accuracy": 0.24001065628255042,
+        "mean_regression_accuracy": 0.39611699431451164,
+        "mean_shift_before": 19.041843398864234,
+        "mean_shift_after": 4.7798880009719475
+      }
+    },
+    "detection": {
+      "train_batch": 1,
+      "test_batch": 10,
+      "positive_class": 1,
+      "negative_class": 2,
+      "auc": 0.7666706302021404
+    }
+  }
+}

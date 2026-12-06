@@ -1,0 +1,5 @@
+method,roughness_ratio,correlation_with_raw
+none,1.000000,1.000000
+moving_average(window=11),0.215672,0.926881
+median(window=11),0.368338,0.951934
+"kalman(q=0.001,r=0.04)",0.203988,0.887934
