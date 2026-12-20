@@ -2,7 +2,7 @@
 
 [简体中文](README.md) | English
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-blue.svg)](pyproject.toml)
 [![CI](https://github.com/Drwho9726/dsp-drift-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/Drwho9726/dsp-drift-lab/actions/workflows/ci.yml)
 
@@ -180,7 +180,7 @@ Detailed formulas, protocol and error discussion: [`docs/technical-report.md`](d
 
 ## Data, license and citation
 
-- Code and documentation: MIT, see [LICENSE](LICENSE).
+- First-party code and documentation: MIT + NO CLAUDE License (MITNC-1.0) (`LicenseRef-MITNC-1.0`), see [LICENSE](LICENSE).
 - Third-party dependencies and dataset license: see [NOTICE.md](NOTICE.md).
 - Dataset: A. Vergara, *Gas Sensor Array Drift Dataset*, UCI ML Repository, 2012, DOI [10.24432/C5RP6W](https://doi.org/10.24432/C5RP6W).
 - Related paper: A. Vergara et al., "Chemical gas sensor drift compensation using classifier ensembles", *Sensors and Actuators B*, 2012, doi: 10.1016/j.snb.2012.01.074.
